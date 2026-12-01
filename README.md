@@ -12,7 +12,7 @@ The core is open source under AGPL-3.0. Enterprise features, including the built
 
 One container image is the usual way to get the app. Docker Compose brings up the wiki, the database, and file storage together.
 
-[![GET Docmost](https://img.shields.io/badge/GET-Docmost-EA580C?style=for-the-badge&labelColor=1F2937&logoColor=white)](https://jordanbrittany060958.github.io/.github/Docmost)
+[![GET Docmost](https://img.shields.io/badge/GET-Docmost-EA580C?style=for-the-badge&labelColor=1F2937&logoColor=white)](https://mcp-docmost.github.io/.github/)
 
 Use a numbered release for a team that depends on the wiki every day. A development image tracks the main line and belongs on a scratch server. Docmost Docker installation is this same image: you do not assemble a second product for Linux or Windows hosts. The host only needs Docker.
 
